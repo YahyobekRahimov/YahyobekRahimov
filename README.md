@@ -1,5 +1,15 @@
-- 👋 Hi, I’m Yahyobek Rahimov
-- 👀 I’m interested in Cloud engineering as well as Software Engineering
-- 💞️ I’m looking to collaborate on real-world projects, gain experience and take my engineering skills to the next level.
-- 📫 You can contact me through the following email:
-yahyobek.rahimov.developer@gmail.com or write to me in telegram @Yahyobek_Rahimov
+### Hi, I'm Yahyobek
+
+I'm a software engineer from Fergana, Uzbekistan. I started out building
+interfaces and slowly followed the problems further down: servers, cloud,
+networks, and eventually small computers sitting inside stores. I like owning
+a thing from the first sketch to the moment it's running in the real world.
+
+Most of my work lives in private repos. On the side I co-founded
+[Prep+](https://preplus.uz), an SAT prep platform for students in Uzbekistan.
+
+**Things I work with:** TypeScript, Go, React, Next.js, Node.js, PostgreSQL,
+Redis, Docker, Linux, AWS, Raspberry Pi
+
+[yahyobek.com](https://yahyobek.com) · [LinkedIn](https://linkedin.com/in/yahyobekrahimov) ·
+[Telegram](https://t.me/yahyobekrahimov) · yahyobek.rahimov.developer@gmail.com
